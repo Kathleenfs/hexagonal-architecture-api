@@ -49,7 +49,7 @@ This approach keeps the business logic isolated from infrastructure details such
 ## Technologies
 
 * Java 21
-* Spring Boot 3
+* Spring Boot 4.1
 * Spring Web
 * Spring Data JPA
 * PostgreSQL

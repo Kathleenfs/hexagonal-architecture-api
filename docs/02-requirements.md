@@ -274,7 +274,7 @@ Database schema changes must be versioned using **Flyway migrations**.
 The initial version will use:
 
 * Java 21.
-* Spring Boot 3.
+* Spring Boot 4.1.
 * Maven.
 * PostgreSQL.
 * REST as the primary input adapter.

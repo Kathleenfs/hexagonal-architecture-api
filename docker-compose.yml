@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: hexagonal-architecture-postgres
+
+    environment:
+      POSTGRES_DB: hexagonal_architecture
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+
+    ports:
+      - "5434:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
